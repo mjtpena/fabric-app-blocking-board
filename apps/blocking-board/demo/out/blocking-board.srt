@@ -1,0 +1,51 @@
+1
+00:00:03,206 --> 00:00:06,689
+Winter sweaters often come off the blocking mat eight
+
+2
+00:00:06,689 --> 00:00:11,026
+centimetres wider than planned because swatches were measured dry.
+
+3
+00:00:11,476 --> 00:00:15,170
+Blocking Board puts every sweater plan to true scale
+
+4
+00:00:15,170 --> 00:00:19,006
+on a one-centimetre felt mat using your blocked gauge.
+
+5
+00:00:20,008 --> 00:00:23,718
+The Schedule Slip tool prints the exact cast-on count
+
+6
+00:00:23,718 --> 00:00:28,338
+and distributes sleeve increases evenly across the available rows.
+
+7
+00:00:28,788 --> 00:00:31,908
+No manual rounding or bunched-up shaping.
+
+8
+00:00:32,721 --> 00:00:35,728
+In Tech Check, an unwashed swatch blocks sign-off, and
+
+9
+00:00:35,728 --> 00:00:38,401
+a pattern checker cannot approve their own plan.
+
+10
+00:00:38,851 --> 00:00:41,701
+Fjord Fisherman passes all five gates, so the
+
+11
+00:00:41,701 --> 00:00:44,741
+checker can mark it tech-checked with one click.
+
+12
+00:00:45,191 --> 00:00:49,332
+Built on Microsoft Fabric Apps, Blocking Board keeps swatch
+
+13
+00:00:49,332 --> 00:00:52,911
+maths, blocking logs, and tech checks in one place.
